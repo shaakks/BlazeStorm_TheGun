@@ -1,0 +1,47 @@
+[
+  {
+    "id": "alert-001",
+    "title": "Heat Advisory for Makkah Region",
+    "source": "Saudi Civil Defence",
+    "severity": "high",
+    "timestamp": "2026-04-17T10:30:00Z",
+    "description": "Temperatures expected to exceed 45°C in Makkah between 12:00–16:00. Pilgrims advised to avoid outdoor movement during peak hours.",
+    "category": "weather"
+  },
+  {
+    "id": "alert-002",
+    "title": "Increased Umrah Traffic — Jeddah Airport",
+    "source": "General Authority of Civil Aviation",
+    "severity": "medium",
+    "timestamp": "2026-04-17T09:15:00Z",
+    "description": "Over 40 Umrah charter flights expected at OEJN today. Ground transportation between Jeddah and Makkah may experience 2–3 hour delays.",
+    "category": "transport"
+  },
+  {
+    "id": "alert-003",
+    "title": "Dust Storm Warning — Madinah to Yanbu Corridor",
+    "source": "National Centre for Meteorology",
+    "severity": "critical",
+    "timestamp": "2026-04-17T08:00:00Z",
+    "description": "Sandstorm with visibility below 500m expected along Highway 15 between Madinah and Yanbu. Motorists urged to delay travel or use extreme caution.",
+    "category": "weather"
+  },
+  {
+    "id": "alert-004",
+    "title": "Water Distribution Points Active — Makkah",
+    "source": "Saudi Red Crescent",
+    "severity": "low",
+    "timestamp": "2026-04-17T07:45:00Z",
+    "description": "Emergency water distribution stations activated at Al Haram perimeter and along Ibrahim Al-Khalil Road due to high temperatures.",
+    "category": "health"
+  },
+  {
+    "id": "alert-005",
+    "title": "Road Maintenance — Haramain Expressway Km 85–90",
+    "source": "Ministry of Transport",
+    "severity": "low",
+    "timestamp": "2026-04-16T22:00:00Z",
+    "description": "Single-lane closure on Haramain Expressway between km 85–90 for overnight maintenance. Expected to reopen by 06:00.",
+    "category": "transport"
+  }
+]
